@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EuroQuart — În construcție</title>
+<meta name="description" content="EuroQuart — site în construcție.">
+<meta name="theme-color" content="#0a1730">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a1730;
+    --bg-deep: #060f22;
+    --navy: #1f3a6e;
+    --navy-light: #2c4f8f;
+    --white: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    background: radial-gradient(ellipse at center, var(--bg) 0%, var(--bg-deep) 100%);
+    color: var(--white);
+    font-family: "Bebas Neue", "Nimbus Sans", "Helvetica Neue", Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+  .stripe {
+    height: 22px;
+    background: repeating-linear-gradient(
+      -45deg,
+      var(--navy) 0 22px,
+      var(--bg-deep) 22px 44px
+    );
+    border-top: 1px solid var(--navy-light);
+    border-bottom: 1px solid var(--navy-light);
+  }
+  header {
+    padding: 28px 40px;
+    letter-spacing: 0.2em;
+    font-size: 22px;
+    color: var(--navy-light);
+  }
+  header span { color: var(--white); }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 24px;
+    gap: 28px;
+  }
+  .tag {
+    font-size: clamp(16px, 2vw, 22px);
+    letter-spacing: 0.35em;
+    color: #8fa6d1;
+    border: 1px solid var(--navy-light);
+    padding: 8px 18px 6px;
+  }
+  h1 {
+    font-weight: 400;
+    font-size: clamp(48px, 9vw, 140px);
+    line-height: 0.95;
+    letter-spacing: 0.02em;
+    max-width: 14ch;
+  }
+  .bar {
+    width: min(320px, 60vw);
+    height: 6px;
+    background: var(--bg-deep);
+    border: 1px solid var(--navy-light);
+    overflow: hidden;
+  }
+  .bar::after {
+    content: "";
+    display: block;
+    width: 40%;
+    height: 100%;
+    background: var(--navy-light);
+    animation: load 2.4s ease-in-out infinite;
+  }
+  @keyframes load {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(260%); }
+  }
+  footer {
+    padding: 24px 40px;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+    color: #5f78a8;
+    text-align: center;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar::after { animation: none; width: 100%; }
+  }
+</style>
+</head>
+<body>
+  <div class="stripe"></div>
+  <header><span>EURO</span>QUART</header>
+  <main>
+    <div class="tag">SITE ÎN CONSTRUCȚIE</div>
+    <h1>Fotograful nostru fura curent</h1>
+    <div class="bar" aria-hidden="true"></div>
+  </main>
+  <footer>EUROQUART.COM</footer>
+  <div class="stripe"></div>
+</body>
+</html>
