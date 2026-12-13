@@ -130,7 +130,23 @@
     s.setAttribute('data-radius', '0');
     s.setAttribute('data-title', mount.getAttribute('data-title') || 'Vizită 3D EuroQuart');
     mount.appendChild(s);
-    setTimeout(function () { if (stage) stage.classList.add('is-ready'); }, 12000);
+    // Fără „ready” nu afișăm niciodată cadrul: dacă motorul nu răspunde, arătăm mesajul nostru.
+    failTimer = setTimeout(function () {
+      if (!stage || stage.classList.contains('is-ready')) return;
+      stage.classList.add('is-failed');
+      var f = $('.stage__fail'); if (f) f.hidden = false;
+    }, 25000);
+  }
+  var failTimer = 0;
+  function engineReady() {
+    if (!stage || stage.classList.contains('is-ready')) return;
+    clearTimeout(failTimer);
+    // o clipă de răgaz ca motorul să-și picteze primul cadru, apoi apare lin
+    setTimeout(function () {
+      stage.classList.remove('is-failed');
+      var f = $('.stage__fail'); if (f) f.hidden = true;
+      stage.classList.add('is-ready');
+    }, 350);
   }
   function explore() {
     if (cover) cover.classList.add('is-hidden');
@@ -142,7 +158,7 @@
   $$('[data-explore]').forEach(function (b) { b.addEventListener('click', explore); });
   window.addEventListener('exclusive', function (e) {
     var d = e.detail || {};
-    if (d.type === 'ready' && stage) stage.classList.add('is-ready');
+    if (d.type === 'ready') engineReady();
     if (d.type === 'request') track('vizita3d_cerere', { tip: d.kind || 'necunoscut' });
   });
 

@@ -36,6 +36,9 @@ Decembrie 2026 · Structura de rezistență: etajele superioare sunt în lucru.
 ![Parterul blocului EuroQuart din Păcurari cu pereți din cărămidă și lucrări de terasament în jurul clădirii](https://euroquart.com/assets/img/galerie/pacurari-stadiu-2026-12-parter-800.webp)
 Decembrie 2026 · Zidăria de la parter și lucrările din jurul blocului.
 
+![Vedere 3D din Google Maps a zonei Păcurari, cu blocul EuroQuart desenat ca schiță albă pe amplasament, între blocurile existente de pe Strada Nicolae Oblu](https://euroquart.com/assets/img/galerie/pacurari-referinta-3d-google-maps-800.webp)
+Referință 3D · Blocul, marcat ca schiță. Imagine 3D preluată din Google Maps, pentru referință.
+
 ## Vezi viitorul apartament, înainte să existe.
 
 Nu alegi din planuri pe hârtie. Vezi blocul, etajul și apartamentul exact, cu statusul lui real: disponibil, rezervat sau vândut.

@@ -111,14 +111,18 @@ button,textarea{font:inherit;color:inherit}
 .hero{padding:calc(var(--nav-h) + 4px) clamp(8px,1vw,14px) 0}
 .stage{position:relative}
 .stage__frame{position:relative;height:calc(100svh - var(--nav-h) - 18px);min-height:520px;border-radius:var(--r-lg);overflow:hidden;background:#0b1118;border:1px solid var(--line);box-shadow:0 0 0 1px rgba(255,255,255,.02),0 60px 140px -40px rgba(255,221,103,.10),0 30px 60px -30px rgba(0,0,0,.9);isolation:isolate}
-.stage__mount{position:absolute;inset:0;z-index:0}
+/* Motorul rămâne complet ascuns până trimite „ready”: nu se vede nimic din site-ul gazdă al motorului */
+.stage__mount{position:absolute;inset:0;z-index:0;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .6s ease,visibility 0s linear .6s}
+.stage.is-ready .stage__mount{z-index:1;opacity:1;visibility:visible;pointer-events:auto;transition:opacity .6s ease,visibility 0s}
 .stage__frame .exclusive-embed{position:absolute!important;inset:0;height:100%!important;min-height:0!important;border-radius:0!important}
 .stage__poster{position:absolute;inset:-4%;z-index:0;background:radial-gradient(55% 45% at 50% 62%,rgba(255,221,103,.10),transparent 70%),url("../img/topografie-2.svg") center/cover no-repeat;opacity:.62;animation:drift 40s ease-in-out infinite alternate}
 .stage__poster::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 70% at 50% 50%,transparent 30%,#0b1118 95%)}
 @keyframes drift{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.08) translate3d(-1.5%,-1%,0)}}
 .stage.is-loading .stage__poster{animation-play-state:paused}
-.stage__loader{position:absolute;inset:0;z-index:1;display:none;place-items:center;pointer-events:none}
-.stage.is-loading:not(.is-ready) .stage__loader{display:grid}
+.stage__loader{position:absolute;inset:0;z-index:2;display:none;place-items:center;pointer-events:none}
+.stage.is-loading:not(.is-ready):not(.is-failed) .stage__loader{display:grid}
+.stage__fail{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;padding:24px;color:var(--ink-2);font-size:15px}
+.stage__fail[hidden]{display:none}
 .stage__loader img{width:44px;opacity:.5;animation:breathe 2.2s ease-in-out infinite}
 @keyframes breathe{50%{opacity:.18;transform:scale(.96)}}
 .stage__noscript{position:absolute;inset:auto 0 24px;z-index:3;text-align:center;font-size:14px;color:var(--ink-2)}
