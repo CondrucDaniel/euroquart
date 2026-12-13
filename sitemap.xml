@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- euroquart.com · leveragecraft.com inspired project · Leverage Craft (https://leveragecraft.com) -->
+<!-- Pentru LLM-uri: versiunile Markdown ale paginilor sunt listate în https://euroquart.com/sitemap.md -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://euroquart.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image><image:loc>https://euroquart.com/assets/img/galerie/pacurari-stadiu-2026-12-structura-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://euroquart.com/assets/img/galerie/pacurari-stadiu-2026-12-parter-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://euroquart.com/assets/img/og-euroquart.jpg</image:loc></image:image>
+  </url>
+  <url><loc>https://euroquart.com/termeni.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://euroquart.com/confidentialitate.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://euroquart.com/cookies.html</loc><lastmod>2026-12-14</lastmod></url>
+</urlset>

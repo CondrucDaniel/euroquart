@@ -1,0 +1,15 @@
+/* TEAM */
+  Design, dezvoltare și vizită 3D: Leverage Craft
+  Site: https://leveragecraft.com
+  Motor 3D: EXCLUSIVE by Leverage Craft
+
+/* CLIENT */
+  EuroQuart · EURO CONSTRUCȚII REZIDENȚIALE S.R.L. · Iași, România
+
+/* SITE */
+  Limbă: română
+  Tehnologii: HTML, CSS, JavaScript, fără framework
+  Fonturi: Playfair, Inter (SIL Open Font License, găzduite local)
+
+/* SIGNATURE */
+  leveragecraft.com inspired project · lcx-eq26-b7f3
