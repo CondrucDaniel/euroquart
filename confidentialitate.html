@@ -20,6 +20,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Tag Manager (GTM-MXPL9NMZ): se încarcă doar după acordul pentru statistici din fereastra de cookie-uri -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  window.eqLoadGTM = function () {
+    if (window.eqGTM) return;
+    window.eqGTM = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXPL9NMZ';
+    document.head.appendChild(s);
+  };
+  try { var c = JSON.parse(localStorage.getItem('eq-consent') || 'null'); if (c && c.v === 3 && c.analytics) window.eqLoadGTM(); } catch (e) {}
+</script>
 <title>Politica de confidențialitate | EuroQuart</title>
 <meta name="description" content="Cum prelucrează EuroQuart (EURO CONSTRUCȚII REZIDENȚIALE S.R.L.) datele personale ale vizitatorilor euroquart.com, ale celor care ne contactează și ale proprietarilor cu cont, conform GDPR.">
 <link rel="canonical" href="https://euroquart.com/confidentialitate.html">
@@ -85,7 +102,7 @@
       <li><a class="btn btn--glass" href="./#intrebari">Întrebări</a></li>
     </ul>
     <div class="nav__cta">
-      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
+      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
       <a class="btn btn--accent nav__call" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Cere detalii</span></a>
       <button class="btn btn--glass btn--icon nav__toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu-mobil"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
@@ -97,7 +114,7 @@
   <a href="./#cum-functioneaza">Cum funcționează</a>
   <a href="./#intrebari">Întrebări</a>
   <a href="./#contact">Contact</a>
-  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
+  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
   <a class="btn btn--accent" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg>Cere detalii · +40 799 760 760</a>
 </div>
 <main id="continut" class="legal">
@@ -132,7 +149,9 @@
 <p>Dacă ai cumpărat un apartament, EuroQuart îți poate crea un cont de proprietar în EXCLUSIVE by Leverage Craft. Pentru acesta prelucrăm utilizatorul, parola (stocată criptat) și apartamentul asociat contului, ca să îți poți gestiona apartamentul. Prețul plătit nu este afișat în cont.</p>
 <h3>e) Harta Google</h3>
 <p>Pagina principală afișează o hartă Google Maps cu locația proiectului. Când se încarcă harta, Google primește date tehnice (de exemplu adresa IP) și poate seta cookie-uri, conform propriei politici de confidențialitate.</p>
-<h3>f) Alegerile tale privind cookie-urile</h3>
+<h3>f) Statistici (Google Analytics)</h3>
+<p>Numai dacă îți dai acordul în fereastra de cookie-uri, folosim Google Analytics, încărcat prin Google Tag Manager, ca să înțelegem cum este folosit site-ul: paginile văzute, butoanele folosite, tipul de dispozitiv și browser, orașul sau țara aproximativă și identificatori din cookie-uri. Nu trimitem către Google numele, telefonul sau mesajele tale. Funcțiile de publicitate sunt oprite.</p>
+<h3>g) Alegerile tale privind cookie-urile</h3>
 <p>Salvăm în browserul tău alegerea făcută în fereastra de consimțământ. Detalii în <a href="cookies.html">Politica de cookie-uri</a>.</p>
 
 <h2>3. De ce prelucrăm datele și pe ce temei</h2>
@@ -143,7 +162,7 @@
 <tr><td>Funcționarea și securitatea site-ului și a vizitei 3D, prevenirea abuzurilor</td><td>Art. 6 alin. (1) lit. (f), interes legitim</td></tr>
 <tr><td>Contul de proprietar, pentru apartamentul cumpărat</td><td>Art. 6 alin. (1) lit. (b), executarea contractului</td></tr>
 <tr><td>Afișarea locației proiectului pe harta Google Maps</td><td>Art. 6 alin. (1) lit. (f), interes legitim (să arătăm unde se află proiectul)</td></tr>
-<tr><td>Statistici anonime privind folosirea site-ului, dacă le activăm</td><td>Art. 6 alin. (1) lit. (a), consimțământul tău, pe care îl poți retrage oricând</td></tr>
+<tr><td>Statistici privind folosirea site-ului (Google Analytics, prin Google Tag Manager)</td><td>Art. 6 alin. (1) lit. (a), consimțământul tău, pe care îl poți retrage oricând</td></tr>
 <tr><td>Îndeplinirea obligațiilor legale (contabile, fiscale, cereri ale autorităților)</td><td>Art. 6 alin. (1) lit. (c), obligație legală</td></tr>
 </tbody>
 </table></div>
@@ -152,7 +171,7 @@
 <ul>
 <li><strong>Leverage Craft</strong>, furnizorul site-ului, al vizitei 3D și al contului de proprietar EXCLUSIVE, în calitate de persoană împuternicită: găzduiește aplicația și transmite către EuroQuart cererile trimise din ea, doar pe baza instrucțiunilor noastre.</li>
 <li><strong>Furnizori de infrastructură</strong> folosiți de Leverage Craft și de noi: găzduirea site-ului (GitHub Pages, GitHub Inc.) și baza de date și stocarea vizitei 3D (Supabase Inc.).</li>
-<li><strong>Google</strong> (harta Google Maps) și <strong>WhatsApp / Meta</strong> (doar dacă alegi să ne scrii pe WhatsApp).</li>
+<li><strong>Google</strong> (Google Ireland Limited): harta Google Maps și, doar cu acordul tău, Google Analytics prin Google Tag Manager, ca persoană împuternicită pentru statistici; și <strong>WhatsApp / Meta</strong> (doar dacă alegi să ne scrii pe WhatsApp).</li>
 <li><strong>Echipa de vânzări EuroQuart</strong> și, după caz, consultanții imobiliari care lucrează cu noi pentru proiectul de care ești interesat.</li>
 <li><strong>Autorități publice</strong>, numai când legea ne obligă.</li>
 </ul>
@@ -208,7 +227,7 @@
           <li><a href="./#proiect">Proiectul din Păcurari</a></li>
           <li><a href="./#galerie">Galerie</a></li>
           <li><a href="./#intrebari">Întrebări frecvente</a></li>
-          <li><a href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener">Cont proprietar</a></li>
+          <li><a href="https://leveragecraft.com/exclusive/my" data-owner>Cont proprietar</a></li>
         </ul>
       </div>
       <div>
@@ -288,7 +307,7 @@
   <p>Folosim doar ce este strict necesar ca site-ul să funcționeze. Statisticile pornesc doar dacă accepți. Poți refuza fără nicio consecință. Detalii în <a href="cookies.html">Politica de cookie-uri</a>.</p>
   <ul class="consent__prefs">
     <li><div><strong>Strict necesare</strong><span>Salvează alegerea ta. Mereu active.</span></div><label class="switch"><input type="checkbox" checked disabled aria-label="Strict necesare, mereu active"><i></i></label></li>
-    <li><div><strong>Statistici</strong><span>Măsurare anonimă a vizitelor.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
+    <li><div><strong>Statistici</strong><span>Google Analytics: cum este folosit site-ul.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
   </ul>
   <div class="consent__actions">
     <button class="btn btn--glass" type="button" data-consent="necessary">Refuz</button>

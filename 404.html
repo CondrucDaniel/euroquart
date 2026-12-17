@@ -20,6 +20,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Tag Manager (GTM-MXPL9NMZ): se încarcă doar după acordul pentru statistici din fereastra de cookie-uri -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  window.eqLoadGTM = function () {
+    if (window.eqGTM) return;
+    window.eqGTM = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXPL9NMZ';
+    document.head.appendChild(s);
+  };
+  try { var c = JSON.parse(localStorage.getItem('eq-consent') || 'null'); if (c && c.v === 3 && c.analytics) window.eqLoadGTM(); } catch (e) {}
+</script>
 <title>Pagina nu a fost găsită | EuroQuart</title>
 <meta name="description" content="Pagina căutată nu există pe euroquart.com.">
 <link rel="canonical" href="https://euroquart.com/404.html">
@@ -80,7 +97,7 @@
       <li><a class="btn btn--glass" href="/#intrebari">Întrebări</a></li>
     </ul>
     <div class="nav__cta">
-      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
+      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
       <a class="btn btn--accent nav__call" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Cere detalii</span></a>
       <button class="btn btn--glass btn--icon nav__toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu-mobil"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
@@ -92,7 +109,7 @@
   <a href="/#cum-functioneaza">Cum funcționează</a>
   <a href="/#intrebari">Întrebări</a>
   <a href="/#contact">Contact</a>
-  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
+  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
   <a class="btn btn--accent" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg>Cere detalii · +40 799 760 760</a>
 </div>
 <main id="continut" class="nf">
@@ -116,7 +133,7 @@
           <li><a href="/#proiect">Proiectul din Păcurari</a></li>
           <li><a href="/#galerie">Galerie</a></li>
           <li><a href="/#intrebari">Întrebări frecvente</a></li>
-          <li><a href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener">Cont proprietar</a></li>
+          <li><a href="https://leveragecraft.com/exclusive/my" data-owner>Cont proprietar</a></li>
         </ul>
       </div>
       <div>
@@ -196,7 +213,7 @@
   <p>Folosim doar ce este strict necesar ca site-ul să funcționeze. Statisticile pornesc doar dacă accepți. Poți refuza fără nicio consecință. Detalii în <a href="/cookies.html">Politica de cookie-uri</a>.</p>
   <ul class="consent__prefs">
     <li><div><strong>Strict necesare</strong><span>Salvează alegerea ta. Mereu active.</span></div><label class="switch"><input type="checkbox" checked disabled aria-label="Strict necesare, mereu active"><i></i></label></li>
-    <li><div><strong>Statistici</strong><span>Măsurare anonimă a vizitelor.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
+    <li><div><strong>Statistici</strong><span>Google Analytics: cum este folosit site-ul.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
   </ul>
   <div class="consent__actions">
     <button class="btn btn--glass" type="button" data-consent="necessary">Refuz</button>

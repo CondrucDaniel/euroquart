@@ -11,7 +11,6 @@
   var LCX = 'lcx-eq26-b7f3';
   var WA_NUMBER = '40799760760';
   // Statistici: lasă gol până când EuroQuart activează un instrument de analiză (ex. GA4: 'G-XXXXXXX').
-  var GA_ID = '';
 
   var doc = document;
   var $ = function (s, r) { return (r || doc).querySelector(s); };
@@ -146,6 +145,7 @@
       stage.classList.remove('is-failed');
       var f = $('.stage__fail'); if (f) f.hidden = true;
       stage.classList.add('is-ready');
+      if (ownerPending) { ownerPending = false; setTimeout(askOwnerSignIn, reduce ? 0 : 700); }
     }, 350);
   }
   function explore() {
@@ -156,6 +156,38 @@
     track('vizita3d_explorare');
   }
   $$('[data-explore]').forEach(function (b) { b.addEventListener('click', explore); });
+
+  /* ---------- „Cont proprietar”: deschide vizita 3D, apoi login-ul din motor (nu site-ul Leverage Craft) ---------- */
+  var ownerPending = false;
+  function askOwnerSignIn() {
+    var f = stage && stage.querySelector('iframe');
+    if (f && f.contentWindow) f.contentWindow.postMessage({ source: 'exclusive-host', type: 'owner-sign-in' }, 'https://leveragecraft.com');
+  }
+  function openOwner() {
+    track('cont_proprietar');
+    if (!stage) { // paginile legale: mergem pe pagina principală, care face restul
+      window.location.href = (window.location.protocol === 'file:' ? 'index.html' : '/') + '#cont-proprietar';
+      return;
+    }
+    if (stage.classList.contains('is-ready')) {
+      stage.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'end' });
+      setTimeout(askOwnerSignIn, reduce ? 0 : 450);
+      return;
+    }
+    ownerPending = true;
+    explore();
+  }
+  $$('[data-owner]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault(); // fără JavaScript, linkul rămâne portalul proprietarilor
+      openOwner();
+    });
+  });
+  if (stage && window.location.hash === '#cont-proprietar') {
+    try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (err) { /* */ }
+    setTimeout(openOwner, 400);
+  }
   window.addEventListener('exclusive', function (e) {
     var d = e.detail || {};
     if (d.type === 'ready') engineReady();
@@ -301,18 +333,16 @@
   }
   function apply(v) {
     state.analytics = !!(v && v.analytics);
-    if (state.analytics && GA_ID && !window.__eqGA) {
-      window.__eqGA = true;
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function () { window.dataLayer.push(arguments); };
-      window.gtag('js', new Date());
-      window.gtag('config', GA_ID, { anonymize_ip: true });
-      var s = doc.createElement('script'); s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
-      doc.head.appendChild(s);
-    }
+    if (state.analytics) { if (typeof window.eqLoadGTM === 'function') window.eqLoadGTM(); }
+    else if (window.eqGTM && typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'denied' });
   }
-  function track(name, params) { if (state.analytics && typeof window.gtag === 'function') window.gtag('event', name, params || {}); }
+  // evenimente pentru Google Tag Manager, trimise doar cu acord (fără date personale)
+  function track(name, params) {
+    if (!state.analytics || !window.eqGTM) return;
+    var ev = { event: name }; params = params || {};
+    for (var k in params) if (Object.prototype.hasOwnProperty.call(params, k)) ev[k] = params[k];
+    (window.dataLayer = window.dataLayer || []).push(ev);
+  }
 
   if (box) {
     box.addEventListener('click', function (e) {

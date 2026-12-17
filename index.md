@@ -114,7 +114,7 @@ Da. EuroQuart construiește și vinde apartamentele din proiectele proprii, așa
 
 ### Am cumpărat un apartament. Cum îl văd în contul meu?
 
-Fiecare proprietar primește de la EuroQuart un utilizator și o parolă pentru contul de proprietar. Te autentifici din [Cont proprietar](https://leveragecraft.com/exclusive/my) și poți gestiona apartamentul.
+Fiecare proprietar primește de la EuroQuart un utilizator și o parolă pentru contul de proprietar. Apeși [Cont proprietar](https://leveragecraft.com/exclusive/my), se deschide vizita 3D și te autentifici direct în ea, apoi poți gestiona apartamentul.
 
 ### Unde este biroul EuroQuart?
 

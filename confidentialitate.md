@@ -47,7 +47,11 @@ Dacă ai cumpărat un apartament, EuroQuart îți poate crea un cont de propriet
 
 Pagina principală afișează o hartă Google Maps cu locația proiectului. Când se încarcă harta, Google primește date tehnice (de exemplu adresa IP) și poate seta cookie-uri, conform propriei politici de confidențialitate.
 
-### f) Alegerile tale privind cookie-urile
+### f) Statistici (Google Analytics)
+
+Numai dacă îți dai acordul în fereastra de cookie-uri, folosim Google Analytics, încărcat prin Google Tag Manager, ca să înțelegem cum este folosit site-ul: paginile văzute, butoanele folosite, tipul de dispozitiv și browser, orașul sau țara aproximativă și identificatori din cookie-uri. Nu trimitem către Google numele, telefonul sau mesajele tale. Funcțiile de publicitate sunt oprite.
+
+### g) Alegerile tale privind cookie-urile
 
 Salvăm în browserul tău alegerea făcută în fereastra de consimțământ. Detalii în [Politica de cookie-uri](https://euroquart.com/cookies.html).
 
@@ -59,14 +63,14 @@ Salvăm în browserul tău alegerea făcută în fereastra de consimțământ. D
 | Funcționarea și securitatea site-ului și a vizitei 3D, prevenirea abuzurilor | Art. 6 alin. (1) lit. (f), interes legitim |
 | Contul de proprietar, pentru apartamentul cumpărat | Art. 6 alin. (1) lit. (b), executarea contractului |
 | Afișarea locației proiectului pe harta Google Maps | Art. 6 alin. (1) lit. (f), interes legitim (să arătăm unde se află proiectul) |
-| Statistici anonime privind folosirea site-ului, dacă le activăm | Art. 6 alin. (1) lit. (a), consimțământul tău, pe care îl poți retrage oricând |
+| Statistici privind folosirea site-ului (Google Analytics, prin Google Tag Manager) | Art. 6 alin. (1) lit. (a), consimțământul tău, pe care îl poți retrage oricând |
 | Îndeplinirea obligațiilor legale (contabile, fiscale, cereri ale autorităților) | Art. 6 alin. (1) lit. (c), obligație legală |
 
 ## 4. Cine mai are acces la date
 
 - **Leverage Craft**, furnizorul site-ului, al vizitei 3D și al contului de proprietar EXCLUSIVE, în calitate de persoană împuternicită: găzduiește aplicația și transmite către EuroQuart cererile trimise din ea, doar pe baza instrucțiunilor noastre.
 - **Furnizori de infrastructură** folosiți de Leverage Craft și de noi: găzduirea site-ului (GitHub Pages, GitHub Inc.) și baza de date și stocarea vizitei 3D (Supabase Inc.).
-- **Google** (harta Google Maps) și **WhatsApp / Meta** (doar dacă alegi să ne scrii pe WhatsApp).
+- **Google** (Google Ireland Limited): harta Google Maps și, doar cu acordul tău, Google Analytics prin Google Tag Manager, ca persoană împuternicită pentru statistici; și **WhatsApp / Meta** (doar dacă alegi să ne scrii pe WhatsApp).
 - **Echipa de vânzări EuroQuart** și, după caz, consultanții imobiliari care lucrează cu noi pentru proiectul de care ești interesat.
 - **Autorități publice**, numai când legea ne obligă.
 

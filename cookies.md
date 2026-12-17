@@ -25,9 +25,9 @@ Cookie-urile și stocarea locală (localStorage) sunt mici fișiere sau înregis
 | `eq-consent` | euroquart.com | Reține alegerea ta privind cookie-urile. | Strict necesar · localStorage, până la ștergere |
 | `theme` | leveragecraft.com (vizita 3D) | Reține setările de afișare ale vizitei 3D. | Strict necesar · doar după „Explorează în 3D” · localStorage, până la ștergere |
 | Cookie-uri Google Maps (de exemplu `NID`) | google.com | Afișarea hărții integrate cu locația proiectului. | Terț · setate de Google când se încarcă harta, conform [politicii Google](https://policies.google.com/technologies/cookies?hl=ro) |
-| Statistici (de exemplu `_ga`) | Google Analytics, doar dacă îl activăm | Măsurare anonimă a vizitelor. | Opțional · se setează doar cu acordul tău |
+| `_ga`, `_ga_*` | Google Analytics, încărcat prin Google Tag Manager (Google Ireland Limited) | Statistici despre folosirea site-ului: paginile văzute, butoanele folosite (de exemplu „Cere detalii”, „Explorează în 3D”), tipul de dispozitiv și browser. | Opțional · doar cu acordul tău · până la 2 ani |
 
-În prezent site-ul nu încarcă niciun instrument de statistici. Dacă vom activa unul, acesta va porni doar după ce îți dai acordul în fereastra de cookie-uri, iar tabelul de mai sus va fi actualizat.
+Statisticile sunt măsurate cu Google Analytics, încărcat prin Google Tag Manager. Ele pornesc doar după ce alegi „Accept toate” sau activezi „Statistici” din „Setări”. Dacă refuzi, nu se încarcă nimic de la Google Tag Manager sau Google Analytics. Poți retrage acordul oricând, din „Setări cookie-uri” din subsolul paginii; după retragere nu mai trimitem statistici, iar cookie-urile deja setate le poți șterge din browser. Detalii despre cum folosește Google aceste date: [politica Google](https://policies.google.com/technologies/partner-sites?hl=ro).
 
 ## 3. Vizita 3D
 

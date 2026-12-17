@@ -20,6 +20,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Tag Manager (GTM-MXPL9NMZ): se încarcă doar după acordul pentru statistici din fereastra de cookie-uri -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  window.eqLoadGTM = function () {
+    if (window.eqGTM) return;
+    window.eqGTM = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    gtag('js', new Date());
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MXPL9NMZ';
+    document.head.appendChild(s);
+  };
+  try { var c = JSON.parse(localStorage.getItem('eq-consent') || 'null'); if (c && c.v === 3 && c.analytics) window.eqLoadGTM(); } catch (e) {}
+</script>
 <title>Politica de cookie-uri | EuroQuart</title>
 <meta name="description" content="Ce stochează euroquart.com în browserul tău: doar stocare strict necesară, harta Google și statisticile doar cu acordul tău, fonturi găzduite local.">
 <link rel="canonical" href="https://euroquart.com/cookies.html">
@@ -85,7 +102,7 @@
       <li><a class="btn btn--glass" href="./#intrebari">Întrebări</a></li>
     </ul>
     <div class="nav__cta">
-      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
+      <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
       <a class="btn btn--accent nav__call" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Cere detalii</span></a>
       <button class="btn btn--glass btn--icon nav__toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu-mobil"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
@@ -97,7 +114,7 @@
   <a href="./#cum-functioneaza">Cum funcționează</a>
   <a href="./#intrebari">Întrebări</a>
   <a href="./#contact">Contact</a>
-  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
+  <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" data-owner><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
   <a class="btn btn--accent" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg>Cere detalii · +40 799 760 760</a>
 </div>
 <main id="continut" class="legal">
@@ -122,10 +139,10 @@
 <tr><td><code>eq-consent</code></td><td>euroquart.com</td><td>Reține alegerea ta privind cookie-urile.</td><td>Strict necesar · localStorage, până la ștergere</td></tr>
 <tr><td><code>theme</code></td><td>leveragecraft.com (vizita 3D)</td><td>Reține setările de afișare ale vizitei 3D.</td><td>Strict necesar · doar după „Explorează în 3D” · localStorage, până la ștergere</td></tr>
 <tr><td>Cookie-uri Google Maps (de exemplu <code>NID</code>)</td><td>google.com</td><td>Afișarea hărții integrate cu locația proiectului.</td><td>Terț · setate de Google când se încarcă harta, conform <a href="https://policies.google.com/technologies/cookies?hl=ro" target="_blank" rel="noopener">politicii Google</a></td></tr>
-<tr><td>Statistici (de exemplu <code>_ga</code>)</td><td>Google Analytics, doar dacă îl activăm</td><td>Măsurare anonimă a vizitelor.</td><td>Opțional · se setează doar cu acordul tău</td></tr>
+<tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Google Analytics, încărcat prin Google Tag Manager (Google Ireland Limited)</td><td>Statistici despre folosirea site-ului: paginile văzute, butoanele folosite (de exemplu „Cere detalii”, „Explorează în 3D”), tipul de dispozitiv și browser.</td><td>Opțional · doar cu acordul tău · până la 2 ani</td></tr>
 </tbody>
 </table></div>
-<p>În prezent site-ul nu încarcă niciun instrument de statistici. Dacă vom activa unul, acesta va porni doar după ce îți dai acordul în fereastra de cookie-uri, iar tabelul de mai sus va fi actualizat.</p>
+<p>Statisticile sunt măsurate cu Google Analytics, încărcat prin Google Tag Manager. Ele pornesc doar după ce alegi „Accept toate” sau activezi „Statistici” din „Setări”. Dacă refuzi, nu se încarcă nimic de la Google Tag Manager sau Google Analytics. Poți retrage acordul oricând, din „Setări cookie-uri” din subsolul paginii; după retragere nu mai trimitem statistici, iar cookie-urile deja setate le poți șterge din browser. Detalii despre cum folosește Google aceste date: <a href="https://policies.google.com/technologies/partner-sites?hl=ro" target="_blank" rel="noopener">politica Google</a>.</p>
 
 <h2>3. Vizita 3D</h2>
 <p>Vizita 3D este furnizată de Leverage Craft (EXCLUSIVE by Leverage Craft) și se încarcă de pe leveragecraft.com într-un cadru integrat în pagină <strong>doar după ce apeși „Explorează în 3D”</strong>. Până atunci nu se face nicio conexiune către leveragecraft.com. Odată pornită, vizita 3D folosește doar stocarea strict necesară funcționării și nu setează cookie-uri de statistici sau publicitate fără consimțământ.</p>
@@ -158,7 +175,7 @@
           <li><a href="./#proiect">Proiectul din Păcurari</a></li>
           <li><a href="./#galerie">Galerie</a></li>
           <li><a href="./#intrebari">Întrebări frecvente</a></li>
-          <li><a href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener">Cont proprietar</a></li>
+          <li><a href="https://leveragecraft.com/exclusive/my" data-owner>Cont proprietar</a></li>
         </ul>
       </div>
       <div>
@@ -238,7 +255,7 @@
   <p>Folosim doar ce este strict necesar ca site-ul să funcționeze. Statisticile pornesc doar dacă accepți. Poți refuza fără nicio consecință. Detalii în <a href="cookies.html">Politica de cookie-uri</a>.</p>
   <ul class="consent__prefs">
     <li><div><strong>Strict necesare</strong><span>Salvează alegerea ta. Mereu active.</span></div><label class="switch"><input type="checkbox" checked disabled aria-label="Strict necesare, mereu active"><i></i></label></li>
-    <li><div><strong>Statistici</strong><span>Măsurare anonimă a vizitelor.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
+    <li><div><strong>Statistici</strong><span>Google Analytics: cum este folosit site-ul.</span></div><label class="switch"><input type="checkbox" data-consent-analytics aria-label="Permite statistici"><i></i></label></li>
   </ul>
   <div class="consent__actions">
     <button class="btn btn--glass" type="button" data-consent="necessary">Refuz</button>
