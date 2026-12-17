@@ -162,6 +162,31 @@
     if (d.type === 'request') track('vizita3d_cerere', { tip: d.kind || 'necunoscut' });
   });
 
+  /* ---------- Fereastra „Cere detalii”: apel sau WhatsApp ---------- */
+  var dm = $('[data-details-modal]');
+  if (dm && typeof dm.showModal === 'function') {
+    var lastFocus = null;
+    var closeDetails = function () { if (dm.open) dm.close(); };
+    $$('[data-details]').forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        e.preventDefault(); // fără JavaScript, butonul rămâne un apel direct (href tel:)
+        lastFocus = b;
+        dm.showModal();
+        doc.documentElement.classList.add('is-details-open');
+        track('cere_detalii_deschis');
+      });
+    });
+    $('[data-details-close]', dm).addEventListener('click', closeDetails);
+    dm.addEventListener('click', function (e) {
+      if (e.target === dm) { closeDetails(); return; } // click în afara cardului
+      if (e.target.closest('.details__opt')) setTimeout(closeDetails, 150);
+    });
+    dm.addEventListener('close', function () {
+      doc.documentElement.classList.remove('is-details-open');
+      if (lastFocus) { try { lastFocus.focus({ preventScroll: true }); } catch (err) { /* */ } }
+    });
+  }
+
   /* ---------- Apeluri și WhatsApp (măsurate doar cu acord) ---------- */
   doc.addEventListener('click', function (e) {
     if (e.target.closest('[data-call]')) track('cere_detalii_telefon');

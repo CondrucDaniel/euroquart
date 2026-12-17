@@ -77,6 +77,6 @@ Acești termeni sunt guvernați de legea română. Orice neînțelegere se rezol
 
 ## 10. Contact
 
-EuroQuart · [+40 799 760 760](tel:+40799760760) (telefon și WhatsApp) · Str. Iancu Flondor 2L, Iași.
+EuroQuart · [+40 799 760 760](tel:+40799760760) (telefon și WhatsApp) · Str. Nicolae Oblu 20A, Iași.
 
 Pentru proprietatea intelectuală asupra Site-ului și a motorului EXCLUSIVE: Leverage Craft, [leveragecraft.com](https://leveragecraft.com).

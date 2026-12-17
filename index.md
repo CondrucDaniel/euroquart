@@ -118,7 +118,7 @@ Fiecare proprietar primește de la EuroQuart un utilizator și o parolă pentru 
 
 ### Unde este biroul EuroQuart?
 
-Biroul EuroQuart este în Iași, pe Str. Iancu Flondor 2L. Sediul social al EURO CONSTRUCȚII REZIDENȚIALE S.R.L. este în Bacău, Calea Moldovei nr. 165.
+Biroul EuroQuart este în Iași, pe Str. Nicolae Oblu 20A. Sediul social al EURO CONSTRUCȚII REZIDENȚIALE S.R.L. este în Bacău, Calea Moldovei nr. 165.
 
 ### Cine a creat vizita 3D EuroQuart?
 
@@ -130,7 +130,7 @@ Vizita 3D și contul de proprietar sunt realizate cu EXCLUSIVE, motorul 3D pentr
 
 [+40 799 760 760](tel:+40799760760)
 
-- Birou: Str. Iancu Flondor 2L, Iași
+- Birou: Str. Nicolae Oblu 20A, Iași
 - [Instagram](https://www.instagram.com/euroquart/) · [Facebook](https://www.facebook.com/profile.php?id=61596436929918)
 
 ## Contact rapid

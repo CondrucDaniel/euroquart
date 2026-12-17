@@ -20,7 +20,7 @@ Operatorul datelor tale este **EURO CONSTRUCȚII REZIDENȚIALE S.R.L.**, care ac
 
 - CUI 19038693, Nr. Reg. Com. J2006001092273;
 - sediul social: Calea Moldovei nr. 165, Bacău, jud. Bacău;
-- birou: Str. Iancu Flondor 2L, Iași;
+- birou: Str. Nicolae Oblu 20A, Iași;
 - telefon și WhatsApp: [+40 799 760 760](tel:+40799760760).
 
 Pentru orice întrebare despre datele tale ne suni sau ne scrii pe WhatsApp la +40 799 760 760, ori ne trimiți o cerere scrisă la sediul social, cu mențiunea „Date personale”.
@@ -93,7 +93,7 @@ Conform Regulamentului (UE) 2016/679 (GDPR) ai dreptul:
 - de a refuza sau de a-ți retrage oricând consimțământul (de exemplu din „Setări cookie-uri”, în subsolul site-ului), fără a afecta prelucrarea făcută până atunci;
 - de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28-30, sector 1, București, [www.dataprotection.ro](https://www.dataprotection.ro).
 
-Pentru a-ți exercita drepturile, sună-ne la [+40 799 760 760](tel:+40799760760) sau trimite o cerere scrisă la sediul social ori la biroul din Iași (Str. Iancu Flondor 2L). Îți răspundem în cel mult o lună.
+Pentru a-ți exercita drepturile, sună-ne la [+40 799 760 760](tel:+40799760760) sau trimite o cerere scrisă la sediul social ori la biroul din Iași (Str. Nicolae Oblu 20A). Îți răspundem în cel mult o lună.
 
 ## 7. Securitate
 

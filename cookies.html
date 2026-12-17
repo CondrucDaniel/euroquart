@@ -86,7 +86,7 @@
     </ul>
     <div class="nav__cta">
       <a class="btn btn--glass nav__owner" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg><span>Cont proprietar</span></a>
-      <a class="btn btn--accent nav__call" href="tel:+40799760760" data-call><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Cere detalii</span></a>
+      <a class="btn btn--accent nav__call" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg><span>Cere detalii</span></a>
       <button class="btn btn--glass btn--icon nav__toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu-mobil"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </nav>
@@ -98,7 +98,7 @@
   <a href="./#intrebari">Întrebări</a>
   <a href="./#contact">Contact</a>
   <a class="btn btn--glass" href="https://leveragecraft.com/exclusive/my" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-user"/></svg>Cont proprietar</a>
-  <a class="btn btn--accent" href="tel:+40799760760" data-call><svg aria-hidden="true"><use href="#i-phone"/></svg>Cere detalii · +40 799 760 760</a>
+  <a class="btn btn--accent" href="tel:+40799760760" data-details aria-haspopup="dialog"><svg aria-hidden="true"><use href="#i-phone"/></svg>Cere detalii · +40 799 760 760</a>
 </div>
 <main id="continut" class="legal">
 <div class="wrap">
@@ -208,6 +208,29 @@
   </div>
   <button class="wa__fab" type="button" aria-label="Trimite un mesaj pe WhatsApp" aria-expanded="false" aria-controls="wa-panel" data-wa-toggle><svg aria-hidden="true"><use href="#i-wa"/></svg></button>
 </div>
+
+<!-- Cere detalii -->
+<dialog class="details" data-details-modal aria-labelledby="detalii-titlu" aria-describedby="detalii-text">
+  <div class="details__card">
+    <button class="btn btn--glass btn--icon details__close" type="button" aria-label="Închide" data-details-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <img class="details__logo" src="assets/img/euroquart-simbol.webp" width="187" height="207" alt="">
+    <h2 id="detalii-titlu">Cere detalii</h2>
+    <p id="detalii-text" class="details__lede">Prețuri, apartamente disponibile sau detalii despre zonă. Alege cum vrei să ne contactezi.</p>
+    <div class="details__options">
+      <a class="details__opt" href="tel:+40799760760" data-call>
+        <span class="details__ico"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+        <span class="details__txt"><small>Sună-ne</small><strong class="details__num">+40 799 760 760</strong></span>
+        <svg class="details__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+      <a class="details__opt details__opt--wa" href="https://wa.me/40799760760?text=Bun%C4%83%20ziua%21%20A%C8%99%20dori%20detalii%20despre%20apartamentele%20EuroQuart%20din%20P%C4%83curari." target="_blank" rel="noopener" data-wa>
+        <span class="details__ico"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+        <span class="details__txt"><small>Scrie-ne pe WhatsApp</small><strong>Trimite un mesaj</strong></span>
+        <svg class="details__go" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+    <p class="details__addr"><svg aria-hidden="true"><use href="#i-pin"/></svg>Birou: Str. Nicolae Oblu 20A, Iași</p>
+  </div>
+</dialog>
 
 <!-- Consimțământ -->
 <aside class="consent" id="consent" role="dialog" aria-modal="false" aria-labelledby="consent-titlu" hidden>
